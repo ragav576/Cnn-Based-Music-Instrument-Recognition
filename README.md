@@ -262,7 +262,7 @@ Natural next steps: CRNNs or attention-based architectures to model temporal str
 
 ## Authors
 
-Padmesh Sivalingam · Aamith Kishore T J · Sri Krishna P · Yaswanth Reddy B · Ragav S · Lekshmi C. R.
+Ragav S · Aamith Kishore T J · Sri Krishna P · Yaswanth Reddy B · Padmesh Sivalingam · Lekshmi C. R.
 Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore, India
 
 ## Citation
